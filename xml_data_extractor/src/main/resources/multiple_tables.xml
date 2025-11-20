@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <customers>
+    <customer>
+      <id>301</id>
+      <name>John Doe1</name>
+      <email>john.doe@example.com</email>
+    </customer>
+    <customer>
+      <id>303</id>
+      <name>Jane Smith1</name>
+      <email>jane.smith@example.com</email>
+    </customer>
+  </customers>
+  <users>
+    <user>
+      <id>303</id>
+      <name>Jane User1</name>
+      <email>user1.jane.smith@example.com</email>
+    </user>
+
+    <user>
+      <id>304</id>
+      <name>Jane User3</name>
+      <email>user3.jane.smith@example.com</email>
+    </user>
+  </users>
+
+</data>
