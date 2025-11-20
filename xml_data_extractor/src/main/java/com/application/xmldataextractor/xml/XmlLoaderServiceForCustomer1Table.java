@@ -1,7 +1,7 @@
-package com.application.soap.xml;
+package com.application.xmldataextractor.xml;
 
-import com.application.soap.model.Customer;
-import com.application.soap.repository.CustomerRepository;
+import com.application.xmldataextractor.model.Customer;
+import com.application.xmldataextractor.repository.CustomerRepository;
 import jakarta.annotation.PostConstruct;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.Unmarshaller;

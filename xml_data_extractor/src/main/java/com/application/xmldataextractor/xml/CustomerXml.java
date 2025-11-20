@@ -1,4 +1,4 @@
-package com.application.soap.xml;
+package com.application.xmldataextractor.xml;
 
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;

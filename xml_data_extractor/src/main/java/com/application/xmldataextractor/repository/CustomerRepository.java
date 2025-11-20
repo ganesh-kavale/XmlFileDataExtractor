@@ -1,6 +1,6 @@
-package com.application.soap.repository;
+package com.application.xmldataextractor.repository;
 
-import com.application.soap.model.Customer;
+import com.application.xmldataextractor.model.Customer;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

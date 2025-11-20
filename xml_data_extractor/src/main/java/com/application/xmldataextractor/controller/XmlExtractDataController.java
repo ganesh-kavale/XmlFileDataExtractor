@@ -1,7 +1,7 @@
-package com.application.soap.controller;
+package com.application.xmldataextractor.controller;
 
 
-import com.application.soap.service.CustomerService;
+import com.application.xmldataextractor.service.CustomerService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

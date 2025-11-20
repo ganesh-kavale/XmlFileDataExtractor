@@ -1,4 +1,4 @@
-package com.application.soap.config;
+package com.application.xmldataextractor.config;
 
 
 import org.springframework.context.annotation.Bean;

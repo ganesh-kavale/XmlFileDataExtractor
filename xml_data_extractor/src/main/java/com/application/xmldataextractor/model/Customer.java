@@ -1,12 +1,12 @@
-package com.application.soap.model;
+package com.application.xmldataextractor.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "users")
-public class User {
+@Table(name = "customers")
+public class Customer {
 
     @Id
     private Long id;
@@ -14,9 +14,9 @@ public class User {
     private String name;
     private String email;
 
-    public User() {}
+    public Customer() {}
 
-    public User(Long id, String name, String email) {
+    public Customer(Long id, String name, String email) {
         this.id = id;
         this.name = name;
         this.email = email;

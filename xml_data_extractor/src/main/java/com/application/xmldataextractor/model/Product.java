@@ -1,4 +1,4 @@
-package com.application.soap.model;
+package com.application.xmldataextractor.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

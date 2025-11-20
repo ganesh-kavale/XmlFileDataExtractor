@@ -1,4 +1,4 @@
-package com.application.soap;
+package com.application.xmldataextractor;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
